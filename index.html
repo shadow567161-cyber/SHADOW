@@ -1,13 +1,78 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>SHADOW</title>
-</head>
-<body style="background:black;color:white;text-align:center;font-family:Arial;margin-top:100px">
+<meta charset="UTF-8">
+<title>SHADOW</title>
 
+<style>
+/* ====== الأساس ====== */
+body {
+  margin: 0;
+  background: #000;
+  color: #00ffcc;
+  font-family: monospace;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ====== الصندوق ====== */
+.box {
+  text-align: center;
+  border: 2px solid #00ffcc;
+  padding: 40px;
+  box-shadow: 0 0 30px #00ffcc;
+}
+
+/* ====== العنوان ====== */
+h1 {
+  font-size: 60px;
+  margin-bottom: 10px;
+  animation: glitch 1s infinite;
+}
+
+/* ====== النص ====== */
+p {
+  opacity: 0.7;
+}
+
+/* ====== الأزرار ====== */
+button {
+  background: black;
+  color: #00ffcc;
+  border: 1px solid #00ffcc;
+  padding: 10px 25px;
+  margin: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #00ffcc;
+  color: black;
+  box-shadow: 0 0 20px #00ffcc;
+}
+
+/* ====== تأثير جليتش ====== */
+@keyframes glitch {
+  0% { text-shadow: 2px 0 red; }
+  50% { text-shadow: -2px 0 blue; }
+  100% { text-shadow: 2px 0 red; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
   <h1>SHADOW</h1>
-  <p>موقع تعليمي</p>
+  <p>Welcome to the dark side</p>
+
+  <button>Enter</button>
+  <button>About</button>
+</div>
 
 </body>
 </html>
